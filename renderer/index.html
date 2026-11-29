@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data: https://cdn.modrinth.com; style-src 'self' 'unsafe-inline'; connect-src 'self' data: blob:">
+  <title>Craft Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="logo">CRAFT<br>LAUNCHER</div>
+
+      <nav>
+        <div class="group">Java Edition</div>
+        <button class="nav" data-page="home">ホーム</button>
+        <button class="nav" data-page="instances">起動構成</button>
+        <button class="nav" data-page="mods">MOD導入</button>
+        <button class="nav" data-page="skin">スキン</button>
+
+        <div class="group">Bedrock Edition</div>
+        <button class="nav" data-page="bedrock">準備中</button>
+      </nav>
+
+      <div class="account" id="account"></div>
+    </aside>
+
+    <main class="main">
+      <div class="titlebar">
+        <button id="btnMin" class="win-btn mint" title="最小化"></button>
+        <button id="btnClose" class="win-btn pink" title="閉じる"></button>
+      </div>
+      <section id="view" class="view"></section>
+    </main>
+
+    <div id="toast" class="toast hidden">
+      <span id="toastText"></span>
+      <div id="toastBarWrap" class="tbar hidden"><i id="toastBar"></i></div>
+    </div>
+    <div id="modal" class="modal hidden"></div>
+    <div id="confirm" class="modal hidden"></div>
+  </div>
+  <script src="vendor/skinview3d.bundle.js"></script>
+  <script src="paint.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
