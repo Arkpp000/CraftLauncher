@@ -1,0 +1,27 @@
+{
+  "name": "craft-launcher",
+  "version": "1.0.0",
+  "description": "Minecraft Java Launcher",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "msmc": "^5.0.5"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.carrot.craftlauncher",
+    "productName": "CraftLauncher",
+    "files": ["main.js", "preload.js", "lib/**/*", "renderer/**/*"],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    }
+  }
+}
